@@ -5,14 +5,14 @@ The focus of this project is mainly to help people who do self diagnosis of dise
 
 End to End Workflow of the Project
 1. Scope and Design
-   **Define the strict boundaries:
-     Limit the domain to WHO and MOHFW information.
-     Avoid random clinical notes, patient data and general research papers.
-   **Define allowed and forbidden o/p s:
-     Provide summaries from mentioned official guidelines
-     Stricly forbid personal medical advices, guess the diagnosis, prescribe doses and treatments etc.
-   **Implement a refusal policy
-     Refuse queries which are out of the scopus of the guidelines or personal medical advices.
+   Define the strict boundaries:
+   Limit the domain to WHO and MOHFW information.
+   Avoid random clinical notes, patient data and general research papers.
+   Define allowed and forbidden o/p s:
+   Provide summaries from mentioned official guidelines
+   Stricly forbid personal medical advices, guess the diagnosis, prescribe doses and treatments etc.
+   Implement a refusal policy:
+   Refuse queries which are out of the scopus of the guidelines or personal medical advices.
 2. Data Curation and Ingestion pipeline 
    
    
