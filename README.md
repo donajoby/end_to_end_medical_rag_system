@@ -14,6 +14,9 @@ End to End Workflow of the Project
    Implement a refusal policy:
    Refuse queries which are out of the scopus of the guidelines or personal medical advices.
 2. Data Curation and Ingestion pipeline 
-   
+   Source selection:
+   Preprocessing:
+   Embedding and indexing:
+   Versioning and governance:
    
    
